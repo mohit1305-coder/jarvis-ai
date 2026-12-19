@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.secret.key
+backend/data/*.key
+backend/data/*.db
+backend/data/*.db-*
+backend/data/uploads/
+backend/data/screenshots/
+backend/data/reports/
+backend/data/vector_store/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node / Next.js / Electron
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
